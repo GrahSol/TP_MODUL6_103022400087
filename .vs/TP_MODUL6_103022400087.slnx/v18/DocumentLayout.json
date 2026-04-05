@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\KULIAH\\KULIAH SEMESTER 4\\TP_MODUL6_103022400087\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1CFFD615-B4D0-492A-B63F-264A54CF0225}|TP_MODUL6_103022400087\\TP_MODUL6_103022400087.csproj|c:\\users\\hp\\documents\\kuliah\\kuliah semester 4\\tp_modul6_103022400087\\tp_modul6_103022400087\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CFFD615-B4D0-492A-B63F-264A54CF0225}|TP_MODUL6_103022400087\\TP_MODUL6_103022400087.csproj|solutionrelative:tp_modul6_103022400087\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\KULIAH\\KULIAH SEMESTER 4\\TP_MODUL6_103022400087\\TP_MODUL6_103022400087\\Program.cs",
+              "RelativeDocumentMoniker": "TP_MODUL6_103022400087\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\KULIAH\\KULIAH SEMESTER 4\\TP_MODUL6_103022400087\\TP_MODUL6_103022400087\\Program.cs",
+              "RelativeToolTip": "TP_MODUL6_103022400087\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T18:29:07.849Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
